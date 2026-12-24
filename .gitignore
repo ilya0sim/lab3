@@ -1,0 +1,5 @@
+*.o
+/lab3
+/lab3.exe
+/numbers.txt
+/.vscode/
